@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IronCore Fitness | Gym and Yoga in Pune</title>
+<style>
+:root{--brand:#dc2626;--brand-dark:#111827;--ink:#1c1917;--paper:#f8fafc;--muted:#64748b;}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Segoe UI',Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;}
+nav{position:sticky;top:0;background:#fff;border-bottom:1px solid #e7e5e4;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;z-index:10;flex-wrap:wrap;gap:8px;}
+.logo{font-weight:800;font-size:20px;color:var(--brand-dark);}
+nav ul{display:flex;gap:22px;list-style:none;flex-wrap:wrap;}
+nav a{text-decoration:none;color:var(--ink);font-size:14px;font-weight:600;}
+nav a:hover{color:var(--brand);}
+@keyframes rise{from{opacity:0;transform:translateY(14px);}to{opacity:1;transform:none;}}
+.hero{padding:70px 6%;background:linear-gradient(135deg,var(--brand) 0%,var(--brand-dark) 100%);color:#fff;text-align:center;}
+.hero h1{font-size:40px;margin-bottom:12px;animation:rise .7s ease both;}
+.hero p{max-width:560px;margin:0 auto 26px;font-size:17px;opacity:.95;animation:rise .7s ease .15s both;}
+.btn{display:inline-block;background:#fff;color:var(--brand-dark);padding:12px 28px;border-radius:999px;font-weight:700;text-decoration:none;animation:rise .7s ease .3s both;}
+section{padding:60px 6%;}
+h2{font-size:28px;margin-bottom:8px;color:var(--brand-dark);}
+.sub{color:var(--muted);margin-bottom:28px;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;}
+.card{background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:22px;transition:transform .2s,box-shadow .2s;}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(0,0,0,.08);}
+.card h3{margin-bottom:8px;font-size:18px;}
+.card p{font-size:14px;color:var(--muted);}
+.btn-small{display:inline-block;margin-top:12px;padding:8px 18px;background:var(--brand);color:#fff;border-radius:999px;text-decoration:none;font-size:13px;font-weight:700;}
+.quote{background:#fff;border-left:4px solid var(--brand);padding:18px 22px;border-radius:8px;margin-bottom:14px;font-style:italic;}
+.quote b{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--muted);}
+.contact-box{background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:26px;}
+.whats-float{position:fixed;bottom:22px;right:22px;width:54px;height:54px;background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);z-index:20;transition:transform .2s;}
+.whats-float:hover{transform:scale(1.1);}
+footer{background:var(--ink);color:#d6d3d1;padding:34px 6%;text-align:center;font-size:13px;}
+footer a{color:#fdba74;}
+@media(max-width:640px){nav ul{gap:12px;}.hero h1{font-size:30px;}}
+.toggle{border:1px solid currentColor;background:none;color:inherit;border-radius:999px;padding:6px 14px;cursor:pointer;font:inherit;font-size:13px;}
+.dark{color-scheme:dark;--ink:#f1f5f9;--paper:#0f172a;--muted:#94a3b8;}
+.dark nav,.dark .card,.dark .quote{background:#1e293b;border-color:#334155;}
+.dark .quote{border-left-color:var(--brand);}
+.dark .logo,.dark h2{color:#f8fafc;}
+.dark footer{background:#020617;color:#cbd5e1;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">IronCore Fitness</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><button class="toggle" id="theme" type="button">Dark mode</button></li>
+  </ul>
+</nav>
+
+<header class="hero">
+  <h1>Get stronger, one session at a time.</h1>
+  <p>A friendly neighbourhood gym and yoga studio in Pune, for first-timers and regulars alike.</p>
+  <a class="btn" href="#services">See our services</a>
+</header>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p class="sub">Training without the intimidation.</p>
+  <p>IronCore Fitness is a place to train at your own pace. Our coaches teach correct form first, help you set realistic goals and keep an eye on your progress, whether it is your first day or your fifth year.</p>
+</section>
+
+<section id="services">
+  <h2>Our services</h2>
+  <p class="sub">Pick one or combine them.</p>
+  <div class="cards">
+    <div class="card"><h3>Strength training</h3><p>Free weights and machines, with a coach on the floor to check your form.</p></div>
+    <div class="card"><h3>Yoga classes</h3><p>Small morning and evening batches to build flexibility, balance and calm.</p></div>
+    <div class="card"><h3>Personal coaching</h3><p>One-to-one sessions with a plan built around your goals and schedule.</p></div>
+  </div>
+</section>
+
+<section id="reviews">
+  <h2>What Customers Say</h2>
+  <div class="quote">"I joined not knowing how to hold a dumbbell. The coaches were patient from day one."<b>Yash Koli, strength training</b></div>
+  <div class="quote">"The morning yoga batch is the best start to my workday."<b>Govind Rathi, yoga</b></div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p class="sub">Three ways to reach us — pick what suits you.</p>
+  <div class="cards">
+    <div class="card"><h3>WhatsApp</h3><p>Fastest reply to ask about plans or book a trial.</p><a class="btn-small" href="https://wa.me/919999999999">Chat on WhatsApp</a></div>
+    <div class="card"><h3>Call Us</h3><p>Direct line, 6 AM to 10 PM, all days.</p><a class="btn-small" href="tel:+919999999999">Call Now</a></div>
+    <div class="card"><h3>Visit Us</h3><p>Abror Vista, Wakad, Pune. Walk-ins welcome.</p></div>
+  </div>
+</section>
+
+<a class="whats-float" href="https://wa.me/919999999999" target="_blank" rel="noopener" title="Chat on WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<footer>
+  <p>© 2026 IronCore Fitness · Abror Vista, Wakad, Pune · +91 99999 99999</p>
+  
+  <p style="margin-top:8px;font-size:12px">Crafted by <b>Sarvesh Dhake</b> · ApnoAI Web Development Intern, December 2026 · <a href="https://apnoai.com">apnoai.com</a> · Verify: apnoai.com/verify?id=APN-PFBT-RY8R</p>
+  
+</footer>
+
+<script>
+const btn=document.getElementById('theme');
+function setTheme(d){document.documentElement.classList.toggle('dark',d);btn.textContent=d?'Light mode':'Dark mode';}
+setTheme(matchMedia('(prefers-color-scheme: dark)').matches);
+btn.onclick=()=>setTheme(!document.documentElement.classList.contains('dark'));
+</script>
+</body>
+</html>
